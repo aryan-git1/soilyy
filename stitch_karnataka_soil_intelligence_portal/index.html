@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore soil maps, crop recommendations, and data sources for Karnataka.">
+  <title>Karnataka Soil Intelligence</title>
+  <link rel="stylesheet" href="assets/css/app.css?v=7">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased">
+  <main class="mx-auto flex min-h-screen w-full max-w-7xl flex-col px-gutter-md py-gutter-lg md:px-page-margin">
+    <header class="site-hero portal-hero relative mb-section overflow-hidden rounded-2xl border border-light-outline-variant">
+      <div aria-hidden="true" class="hero-glow absolute inset-0"></div>
+      <div aria-hidden="true" class="hero-overlay absolute inset-0"></div>
+      <div class="hero-content relative flex flex-col justify-center gap-gutter-lg px-gutter-lg md:px-section">
+        <p class="inline-flex items-center gap-gutter-sm self-start rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-sm text-light-primary">Karnataka Soil Intelligence <span class="text-light-on-surface-variant">/ 31 districts</span></p>
+        <h1 class="font-headline text-headline-lg text-light-on-surface md:text-display-lg">Know your soil. <span class="text-light-primary">Grow with confidence.</span></h1>
+        <p class="max-w-2xl text-body-lg text-light-on-surface-variant">Explore Karnataka's district soil profiles, compare crop fit, and get clear rule-based guidance from one local portal.</p>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <a href="home_soil_map/code.html" class="rounded-full bg-light-primary px-gutter-lg py-gutter-sm font-label text-label-lg text-light-on-primary transition-colors hover:bg-light-primary-container">Explore the soil map</a>
+          <a href="soil_prediction_crop_recommendations/code.html" class="rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-lg py-gutter-sm font-label text-label-lg text-light-on-surface transition-colors hover:bg-light-surface-container-high">Try crop recommendations</a>
+        </div>
+      </div>
+    </header>
+    <nav aria-label="Portal pages" class="grid gap-gutter-md sm:grid-cols-2 lg:grid-cols-3">
+      <a href="home_soil_map/code.html" class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg transition-colors hover:bg-light-surface-container-low">
+        <h2 class="font-headline text-title-lg text-light-primary">Interactive Soil Map</h2>
+        <p class="mt-gutter-xs text-body-md text-light-on-surface-variant">Browse Karnataka's soil and district map.</p>
+      </a>
+      <a href="district_details_bengaluru_rural/code.html" class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg transition-colors hover:bg-light-surface-container-low">
+        <h2 class="font-headline text-title-lg text-light-primary">District Details</h2>
+        <p class="mt-gutter-xs text-body-md text-light-on-surface-variant">View the Bengaluru Rural district profile.</p>
+      </a>
+      <a href="soil_prediction_crop_recommendations/code.html" class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg transition-colors hover:bg-light-surface-container-low">
+        <h2 class="font-headline text-title-lg text-light-primary">Soil Prediction &amp; Crops</h2>
+        <p class="mt-gutter-xs text-body-md text-light-on-surface-variant">Run soil predictions and compare crop recommendations using field and climate measurements.</p>
+      </a>
+      <a href="about_data_sources/code.html" class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg transition-colors hover:bg-light-surface-container-low">
+        <h2 class="font-headline text-title-lg text-light-primary">About &amp; Data Sources</h2>
+        <p class="mt-gutter-xs text-body-md text-light-on-surface-variant">Review the portal's data source information.</p>
+      </a>
+      <a href="sign_in_karnataka_soil_intelligence/code.html" class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg transition-colors hover:bg-light-surface-container-low">
+        <h2 class="font-headline text-title-lg text-light-primary">Local Account</h2>
+        <p class="mt-gutter-xs text-body-md text-light-on-surface-variant">Create an email/password account, sign in, and access your private saved reports.</p>
+      </a>
+    </nav>
+    <p class="mt-gutter-xl text-label-sm text-light-on-surface-variant">Local backend: SQLite accounts, sessions, rule-based soil predictions, and saved reports. Google OAuth is not configured.</p>
+  </main>
+</body>
+</html>

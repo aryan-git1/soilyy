@@ -1,0 +1,12 @@
+Crop Recommendation Dataset
+
+Source: Atharva Ingle, Kaggle
+Dataset page: https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset
+The dataset page identifies this dataset as licensed under Apache License 2.0.
+See LICENSE for the license text.
+
+The dataset contains 2,200 rows with N, P, K, temperature, humidity, pH,
+rainfall, and crop labels. Its collection and augmentation methods, feature
+units, rainfall period, and suitability for Karnataka conditions have not
+been independently verified. Model outputs are experimental and are not
+agronomic advice.

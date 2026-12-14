@@ -1,0 +1,235 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>District Details — Karnataka Soil Intelligence</title>
+  <link rel="stylesheet" href="../assets/css/app.css?v=7">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-light-surface text-light-on-surface font-body antialiased">
+
+  <!-- Shared App Header -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../home_soil_map/code.html" class="flex items-center gap-gutter-sm min-w-0">
+        <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">eco</span>
+        </span>
+        <div class="flex flex-col min-w-0">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface leading-tight truncate">Karnataka Soil Intelligence</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant hidden sm:inline">ICAR &amp; NBSS&amp;LUP Spatial Atlas</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xs">
+        <a href="../home_soil_map/code.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">Home</a>
+        <a href="../home_soil_map/code.html#soil-map" class="px-gutter-md py-gutter-xs rounded bg-light-surface-container-low text-light-primary font-label text-label-lg">Soil Map</a>
+        <a href="../soil_prediction_crop_recommendations/code.html#crop-recommender" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">Crop Recommendations</a>
+        <a href="../soil_prediction_crop_recommendations/code.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">Soil Prediction</a>
+        <a href="../about_data_sources/code.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">About</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <button id="langToggleBtn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">translate</span>
+          <span>EN / ಕನ್ನಡ</span>
+        </button>
+        <a href="../sign_in_karnataka_soil_intelligence/code.html" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-sm transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">login</span>
+          <span>Sign In</span>
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav" class="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobileNav" aria-label="Mobile navigation" hidden class="md:hidden flex flex-col gap-gutter-xs px-gutter-md py-gutter-sm">
+      <a href="../home_soil_map/code.html" class="rounded-full px-gutter-md py-gutter-sm text-light-on-surface-variant hover:bg-light-surface-container-low">Home</a>
+      <a href="../home_soil_map/code.html#soil-map" class="rounded-full px-gutter-md py-gutter-sm text-light-on-surface-variant hover:bg-light-surface-container-low">Soil Map</a>
+      <a href="../soil_prediction_crop_recommendations/code.html#crop-recommender" class="rounded-full px-gutter-md py-gutter-sm text-light-on-surface-variant hover:bg-light-surface-container-low">Crop Recommendations</a>
+      <a href="../soil_prediction_crop_recommendations/code.html" class="rounded-full px-gutter-md py-gutter-sm text-light-on-surface-variant hover:bg-light-surface-container-low">Soil Prediction</a>
+      <a href="../about_data_sources/code.html" class="rounded-full px-gutter-md py-gutter-sm text-light-on-surface-variant hover:bg-light-surface-container-low">About</a>
+      <a href="../sign_in_karnataka_soil_intelligence/code.html" class="rounded-full px-gutter-md py-gutter-sm text-light-primary hover:bg-light-surface-container-low">Sign In</a>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+    <!-- Breadcrumb & District Switcher -->
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <a href="../home_soil_map/code.html#soil-map" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline self-start">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+          <span>Back to Karnataka Soil Map</span>
+        </a>
+        <h1 id="distTitle" class="font-headline text-headline-lg text-light-on-surface">Bengaluru Rural — District Soil &amp; Crop Profile</h1>
+        <p id="distSubtitle" class="font-body text-body-md text-light-on-surface-variant">Eastern Dry Agro-Climatic Zone • 13.28°N, 77.54°E • Elevation ~910 m</p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <label for="districtSelect" class="sr-only">Switch district</label>
+        <select id="districtSelect" class="px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          <option value="Bengaluru Rural" selected>Bengaluru Rural</option>
+          <option value="Kalaburagi">Kalaburagi</option>
+          <option value="Dakshina Kannada">Dakshina Kannada</option>
+          <option value="Kodagu">Kodagu</option>
+          <option value="Dharwad">Dharwad</option>
+          <option value="Mandya">Mandya</option>
+        </select>
+
+        <button id="openPdfModalBtn" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">picture_as_pdf</span>
+          <span>Download Soil Report (PDF)</span>
+        </button>
+        <p id="pdfDownloadStatus" role="status" aria-live="polite" hidden class="font-label text-label-sm text-light-on-surface-variant"></p>
+      </div>
+    </div>
+
+    <!-- District Information Grid -->
+    <section aria-labelledby="dist-info-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+      <div class="lg:col-span-7 p-gutter-lg rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="dist-info-heading" class="font-headline text-headline-md text-light-on-surface">District Soil Information</h2>
+          <span id="soilBadge" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">
+            <span class="w-2.5 h-2.5 rounded-full bg-soil-red" aria-hidden="true"></span>
+            <span id="soilBadgeText">Red Soil (Dominant)</span>
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+          <div class="p-gutter-md rounded bg-light-surface-container-low">
+            <p class="font-label text-label-sm text-light-on-surface-variant">Soil pH (Approx.)</p>
+            <p id="statPh" class="font-mono text-title-md text-light-on-surface tabular-nums mt-gutter-xs">6.2 – 7.4</p>
+          </div>
+          <div class="p-gutter-md rounded bg-light-surface-container-low">
+            <p class="font-label text-label-sm text-light-on-surface-variant">Annual Rainfall</p>
+            <p id="statRain" class="font-mono text-title-md text-light-on-surface tabular-nums mt-gutter-xs">780 mm</p>
+          </div>
+          <div class="p-gutter-md rounded bg-light-surface-container-low">
+            <p class="font-label text-label-sm text-light-on-surface-variant">Mean Temp</p>
+            <p id="statTemp" class="font-mono text-title-md text-light-on-surface tabular-nums mt-gutter-xs">24.5 °C</p>
+          </div>
+          <div class="p-gutter-md rounded bg-light-surface-container-low">
+            <p class="font-label text-label-sm text-light-on-surface-variant">Fertility Status</p>
+            <p id="statFert" class="font-mono text-title-md text-light-primary mt-gutter-xs">Moderate</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+          <div>
+            <h3 class="font-headline text-title-md text-light-on-surface mb-gutter-xs">Soil Characteristics</h3>
+            <p id="soilChars" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Red loamy and red sandy loam soils derived from granite-gneiss parent rock. Well-drained with good aeration, low-to-medium water retention, and neutral to slightly acidic pH.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-headline text-title-md text-light-on-surface mb-gutter-xs">Fertility &amp; Nutrient Profile</h3>
+            <p id="fertDetails" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Available Nitrogen (N): Low–Medium • Phosphorus (P): Low–Medium • Potassium (K): Medium–High. Organic carbon responds well to farmyard manure and green manuring.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soil Distribution Chart Card -->
+      <div class="lg:col-span-5 p-gutter-lg rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-gutter-md">
+        <div>
+          <h2 class="font-headline text-headline-md text-light-on-surface">Approximate Soil Distribution</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">Multi-soil breakdown based on NBSS&amp;LUP &amp; KSRSAC datasets</p>
+        </div>
+
+        <div id="distBars" class="flex flex-col gap-gutter-md">
+          <div>
+            <div class="flex justify-between font-body text-body-md mb-gutter-xs">
+              <span class="text-light-on-surface font-medium">Red Loamy &amp; Sandy Soil</span>
+              <span class="font-mono text-light-on-surface tabular-nums">~68%</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden">
+              <div class="h-full bg-soil-red rounded-full" style="width: 68%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between font-body text-body-md mb-gutter-xs">
+              <span class="text-light-on-surface font-medium">Laterite Soil Patches</span>
+              <span class="font-mono text-light-on-surface tabular-nums">~18%</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden">
+              <div class="h-full bg-soil-laterite rounded-full" style="width: 18%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between font-body text-body-md mb-gutter-xs">
+              <span class="text-light-on-surface font-medium">Mixed Red &amp; Black Pockets</span>
+              <span class="font-mono text-light-on-surface tabular-nums">~14%</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden">
+              <div class="h-full bg-soil-mixed rounded-full" style="width: 14%"></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="font-label text-label-sm text-light-on-surface-variant pt-gutter-sm border-t border-light-outline-variant">
+          Note: District-level figures are approximate; local taluk soil testing is advised before fertilizer application.
+        </p>
+      </div>
+    </section>
+
+    <!-- Best Crop Recommendations Highlight -->
+    <section aria-labelledby="best-crops-heading" class="flex flex-col gap-gutter-md">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-sm">
+        <div>
+          <h2 id="best-crops-heading" class="font-headline text-headline-md text-light-on-surface">Best Crop Recommendations</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">Top-performing crops matched to soil pH, rainfall, and irrigation availability</p>
+        </div>
+        <span class="font-label text-label-sm text-light-on-surface-variant">Suitability scores are agronomic estimates</span>
+      </div>
+
+      <div id="bestCropsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Categorized Suitable Crops Tabs -->
+    <section aria-labelledby="all-crops-heading" class="flex flex-col gap-gutter-md">
+      <h2 id="all-crops-heading" class="font-headline text-headline-md text-light-on-surface">Suitable Crops by Category</h2>
+      <p class="font-body text-body-md text-light-on-surface-variant">Recommendations vary by district and are agronomic estimates.</p>
+
+      <!-- COMPONENT: tabs-horizontal -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+        <div role="tablist" aria-label="Crop categories" class="inline-flex flex-wrap gap-gutter-xs p-gutter-xs rounded-md bg-light-surface-container border border-light-outline-variant">
+          <button type="button" role="tab" data-cat="Cereals" aria-selected="true" class="crop-tab-btn px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change">Cereals</button>
+          <button type="button" role="tab" data-cat="Pulses" aria-selected="false" class="crop-tab-btn px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">Pulses</button>
+          <button type="button" role="tab" data-cat="Oilseeds" aria-selected="false" class="crop-tab-btn px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">Oilseeds</button>
+          <button type="button" role="tab" data-cat="Vegetables" aria-selected="false" class="crop-tab-btn px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">Vegetables</button>
+          <button type="button" role="tab" data-cat="Fruits" aria-selected="false" class="crop-tab-btn px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">Fruits</button>
+          <button type="button" role="tab" data-cat="Commercial crops" aria-selected="false" class="crop-tab-btn px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">Commercial crops</button>
+        </div>
+
+        <div id="categoryCropsGrid" class="mt-gutter-md grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest mt-section">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+      <div>
+        <p class="font-headline text-title-md text-light-on-surface">Karnataka Soil Intelligence</p>
+        <p class="font-body text-label-sm text-light-on-surface-variant">Data aligned with ICAR, NBSS&amp;LUP, Karnataka Dept. of Agriculture, KSRSAC &amp; IMD.</p>
+      </div>
+      <p class="font-body text-label-sm text-light-on-surface-variant">
+        Soil distributions &amp; crop suitability scores are agronomic estimates, not guaranteed yields.
+      </p>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js?v=5" defer></script>
+  <script src="../assets/js/api.js" defer></script>
+  <script src="../assets/js/district_details_bengaluru_rural.js?v=4" defer></script>
+
+
+</body></html>

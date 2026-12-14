@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — Karnataka Soil Intelligence</title>
+  <link rel="stylesheet" href="../assets/css/app.css?v=7">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between bg-light-surface text-light-on-surface font-body antialiased">
+
+  <main class="flex-1 flex flex-col items-center justify-center px-gutter-md py-gutter-xl">
+    <div class="w-full max-w-md flex flex-col gap-gutter-lg">
+      <!-- Brand Header -->
+      <a href="../home_soil_map/code.html" class="flex items-center justify-center gap-gutter-sm self-center">
+        <span class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">eco</span>
+        </span>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-tight">Karnataka Soil Intelligence</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant">ICAR &amp; NBSS&amp;LUP Spatial Atlas</span>
+        </div>
+      </a>
+
+      <!-- Centered Auth Card -->
+      <section aria-labelledby="auth-heading" class="p-gutter-lg md:p-gutter-xl rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs text-center">
+          <h1 id="auth-heading" class="font-headline text-headline-md text-light-on-surface">Sign in to your account</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Save district soil reports, crop comparisons, and field predictions.
+          </p>
+        </div>
+
+        <p id="authModeHint" class="font-label text-label-sm text-light-on-surface-variant text-center">Use your email and password to access saved reports.</p>
+        <form id="emailAuthForm" class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface">Email address</span>
+            <input id="authEmail" type="email" required placeholder="farmer@karnataka.agri.in" class="w-full px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-lg text-light-on-surface">Password</span>
+              <span id="passwordHint" class="font-label text-label-sm text-light-on-surface-variant">At least 12 characters for new accounts.</span>
+            </div>
+            <div class="relative flex items-center">
+              <input id="authPassword" type="password" required maxlength="128" autocomplete="current-password" placeholder="Enter your password" class="w-full pr-11 pl-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <button id="togglePassBtn" type="button" aria-label="Show password" class="absolute right-2 p-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface">
+                <span id="togglePassIcon" class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-12 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">login</span>
+            <span>Sign In</span>
+          </button>
+        </form>
+
+        <!-- Auth Status Feedback Banner -->
+        <div id="authFeedback" hidden class="p-gutter-md rounded border border-light-primary bg-light-surface-container-low flex flex-col gap-gutter-xs">
+          <p id="authFeedbackTitle" class="font-headline text-title-md text-light-primary"></p>
+          <p id="authFeedbackMsg" class="font-body text-body-md text-light-on-surface-variant"></p>
+          <a href="../home_soil_map/code.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline mt-gutter-xs self-start">
+            <span>Go to Karnataka Soil Map</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+          <button id="logoutBtn" type="button" hidden class="self-start font-label text-label-sm text-light-primary hover:underline">Sign out</button>
+        </div>
+
+        <p class="font-body text-body-md text-light-on-surface-variant text-center">
+          New to Karnataka Soil Intelligence?
+          <button id="toggleModeBtn" type="button" class="font-label text-label-lg text-light-primary hover:underline ml-1">Create account</button>
+        </p>
+      </section>
+
+      <a href="../home_soil_map/code.html" class="inline-flex items-center justify-center gap-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        <span>Back to Karnataka Soil Map</span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+      <p class="font-body text-label-sm text-light-on-surface-variant">Karnataka Soil Intelligence • ICAR &amp; NBSS&amp;LUP Spatial Atlas</p>
+      <p class="font-body text-label-sm text-light-on-surface-variant">Email and password sign-in is available for this local app.</p>
+    </div>
+  </footer>
+  <script src="../assets/js/api.js" defer></script>
+  <script src="../assets/js/sign_in_karnataka_soil_intelligence.js?v=2" defer></script>
+
+
+</body></html>

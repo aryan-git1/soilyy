@@ -1,0 +1,1304 @@
+{
+  "Bengaluru Rural": {
+    "zone": "Eastern Dry Zone • 13.28°N, 77.54°E",
+    "soil": "Red Soil",
+    "ph": "6.2 – 7.4",
+    "rain": "780 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Red Soil",
+        68
+      ],
+      [
+        "Laterite Soil",
+        18
+      ],
+      [
+        "Mixed Red and Black Soil",
+        14
+      ]
+    ],
+    "desc": "Well-drained Red Loamy and Red Sandy soils with good aeration, moderate organic carbon, and responsive micronutrient profile.",
+    "crops": [
+      {
+        "name": "Finger Millet (Ragi)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "94%"
+      },
+      {
+        "name": "Red Gram (Tur)",
+        "cat": "Pulse",
+        "season": "Kharif",
+        "score": "88%"
+      },
+      {
+        "name": "Tomato & Cabbage",
+        "cat": "Vegetable",
+        "season": "Rabi/Summer",
+        "score": "86%"
+      }
+    ]
+  },
+  "Bengaluru Urban": {
+    "zone": "Eastern Dry Zone • 12.97°N, 77.59°E",
+    "soil": "Red Soil",
+    "ph": "6.0 – 7.3",
+    "rain": "850 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Red Soil",
+        74
+      ],
+      [
+        "Laterite Soil",
+        16
+      ],
+      [
+        "Alluvial Soil",
+        10
+      ]
+    ],
+    "desc": "Predominantly Red Loamy soils in peri-urban belts supporting intensive vegetable, floriculture, and millet cultivation.",
+    "crops": [
+      {
+        "name": "Finger Millet (Ragi)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "91%"
+      },
+      {
+        "name": "French Beans",
+        "cat": "Vegetable",
+        "season": "Kharif/Rabi",
+        "score": "87%"
+      },
+      {
+        "name": "Mango",
+        "cat": "Fruit",
+        "season": "Perennial",
+        "score": "85%"
+      }
+    ]
+  },
+  "Chikkaballapura": {
+    "zone": "Eastern Dry Zone • 13.43°N, 77.73°E",
+    "soil": "Red Soil",
+    "ph": "6.3 – 7.6",
+    "rain": "710 mm",
+    "fertility": "Low–Mod",
+    "dist": [
+      [
+        "Red Soil",
+        72
+      ],
+      [
+        "Mixed Red and Black Soil",
+        18
+      ],
+      [
+        "Laterite Soil",
+        10
+      ]
+    ],
+    "desc": "Red sandy loam and gravelly red soils with low water-holding capacity; ideal for drought-tolerant millets and drip-irrigated horticulture.",
+    "crops": [
+      {
+        "name": "Finger Millet (Ragi)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "93%"
+      },
+      {
+        "name": "Groundnut",
+        "cat": "Oilseed",
+        "season": "Kharif",
+        "score": "89%"
+      },
+      {
+        "name": "Grapes",
+        "cat": "Fruit",
+        "season": "Perennial",
+        "score": "86%"
+      }
+    ]
+  },
+  "Kolar": {
+    "zone": "Eastern Dry Zone • 13.14°N, 78.13°E",
+    "soil": "Red Soil",
+    "ph": "6.2 – 7.8",
+    "rain": "720 mm",
+    "fertility": "Low–Mod",
+    "dist": [
+      [
+        "Red Soil",
+        76
+      ],
+      [
+        "Laterite Soil",
+        14
+      ],
+      [
+        "Mixed Red and Black Soil",
+        10
+      ]
+    ],
+    "desc": "Deep red loamy to sandy loam soils; low nitrogen and organic matter, highly productive under tank/drip irrigation.",
+    "crops": [
+      {
+        "name": "Mango",
+        "cat": "Fruit",
+        "season": "Perennial",
+        "score": "92%"
+      },
+      {
+        "name": "Tomato",
+        "cat": "Vegetable",
+        "season": "All Season",
+        "score": "90%"
+      },
+      {
+        "name": "Finger Millet (Ragi)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "88%"
+      }
+    ]
+  },
+  "Ramanagara": {
+    "zone": "Eastern Dry Zone • 12.72°N, 77.28°E",
+    "soil": "Red Soil",
+    "ph": "6.1 – 7.4",
+    "rain": "820 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Red Soil",
+        75
+      ],
+      [
+        "Mountain and Forest Soil",
+        15
+      ],
+      [
+        "Alluvial Soil",
+        10
+      ]
+    ],
+    "desc": "Red sandy loams across undulating terrain with fertile valley pockets; supports mulberry sericulture, coconut, and mango.",
+    "crops": [
+      {
+        "name": "Finger Millet (Ragi)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "92%"
+      },
+      {
+        "name": "Coconut",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "89%"
+      },
+      {
+        "name": "Mango",
+        "cat": "Fruit",
+        "season": "Perennial",
+        "score": "88%"
+      }
+    ]
+  },
+  "Tumakuru": {
+    "zone": "Central & Eastern Dry • 13.34°N, 77.10°E",
+    "soil": "Red Soil",
+    "ph": "6.3 – 7.8",
+    "rain": "690 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Red Soil",
+        66
+      ],
+      [
+        "Mixed Red and Black Soil",
+        24
+      ],
+      [
+        "Black Cotton Soil",
+        10
+      ]
+    ],
+    "desc": "Red sandy and loamy soils dominate, transitioning to mixed red-black patches in northern taluks.",
+    "crops": [
+      {
+        "name": "Coconut",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "93%"
+      },
+      {
+        "name": "Finger Millet (Ragi)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "90%"
+      },
+      {
+        "name": "Groundnut",
+        "cat": "Oilseed",
+        "season": "Kharif",
+        "score": "87%"
+      }
+    ]
+  },
+  "Mandya": {
+    "zone": "Southern Dry Zone • 12.52°N, 76.89°E",
+    "soil": "Red Soil",
+    "ph": "6.5 – 7.9",
+    "rain": "700 mm",
+    "fertility": "Mod–High",
+    "dist": [
+      [
+        "Red Soil",
+        62
+      ],
+      [
+        "Alluvial Soil",
+        28
+      ],
+      [
+        "Mixed Red and Black Soil",
+        10
+      ]
+    ],
+    "desc": "Red sandy loams enriched by Cauvery canal alluvial deposits, supporting high-yield paddy and sugarcane.",
+    "crops": [
+      {
+        "name": "Sugarcane",
+        "cat": "Commercial",
+        "season": "Annual",
+        "score": "95%"
+      },
+      {
+        "name": "Paddy (Rice)",
+        "cat": "Cereal",
+        "season": "Kharif/Summer",
+        "score": "93%"
+      },
+      {
+        "name": "Finger Millet (Ragi)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "88%"
+      }
+    ]
+  },
+  "Mysuru": {
+    "zone": "Southern Dry & Transition • 12.30°N, 76.64°E",
+    "soil": "Red Soil",
+    "ph": "6.2 – 7.6",
+    "rain": "780 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Red Soil",
+        65
+      ],
+      [
+        "Mixed Red and Black Soil",
+        20
+      ],
+      [
+        "Mountain and Forest Soil",
+        15
+      ]
+    ],
+    "desc": "Red loamy soils across the plains with fertile black and forest-loam pockets near Kabini and Western Ghats.",
+    "crops": [
+      {
+        "name": "Paddy (Rice)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "90%"
+      },
+      {
+        "name": "Finger Millet (Ragi)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "89%"
+      },
+      {
+        "name": "Cotton",
+        "cat": "Commercial",
+        "season": "Kharif",
+        "score": "84%"
+      }
+    ]
+  },
+  "Chamarajanagara": {
+    "zone": "Southern Dry Zone • 11.92°N, 76.94°E",
+    "soil": "Red Soil",
+    "ph": "6.4 – 7.9",
+    "rain": "740 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Red Soil",
+        52
+      ],
+      [
+        "Mountain and Forest Soil",
+        28
+      ],
+      [
+        "Black Cotton Soil",
+        20
+      ]
+    ],
+    "desc": "Red sandy loams in central plains bordered by forest-humus soils in BR Hills/Bandipur and black soils in Gundlupet.",
+    "crops": [
+      {
+        "name": "Turmeric",
+        "cat": "Commercial",
+        "season": "Kharif",
+        "score": "91%"
+      },
+      {
+        "name": "Maize",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "88%"
+      },
+      {
+        "name": "Sunflower",
+        "cat": "Oilseed",
+        "season": "Rabi",
+        "score": "85%"
+      }
+    ]
+  },
+  "Chitradurga": {
+    "zone": "Central Dry Zone • 14.23°N, 76.40°E",
+    "soil": "Red Soil",
+    "ph": "6.5 – 8.1",
+    "rain": "570 mm",
+    "fertility": "Low–Mod",
+    "dist": [
+      [
+        "Red Soil",
+        55
+      ],
+      [
+        "Black Cotton Soil",
+        25
+      ],
+      [
+        "Mixed Red and Black Soil",
+        20
+      ]
+    ],
+    "desc": "Semi-arid red loams with medium black soils in northern taluks; well-suited to oilseeds, millets, and dryland pulses.",
+    "crops": [
+      {
+        "name": "Groundnut",
+        "cat": "Oilseed",
+        "season": "Kharif",
+        "score": "92%"
+      },
+      {
+        "name": "Maize",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "87%"
+      },
+      {
+        "name": "Onion",
+        "cat": "Vegetable",
+        "season": "Kharif/Rabi",
+        "score": "86%"
+      }
+    ]
+  },
+  "Kalaburagi": {
+    "zone": "North Eastern Dry • 17.33°N, 76.83°E",
+    "soil": "Black Cotton Soil",
+    "ph": "7.4 – 8.4",
+    "rain": "760 mm",
+    "fertility": "Mod–High",
+    "dist": [
+      [
+        "Black Cotton Soil",
+        78
+      ],
+      [
+        "Mixed Red and Black Soil",
+        14
+      ],
+      [
+        "Laterite Soil",
+        8
+      ]
+    ],
+    "desc": "Deep clayey Vertisols (Black Cotton Soil) with high moisture retention and calcium carbonate; Karnataka’s pulse bowl.",
+    "crops": [
+      {
+        "name": "Red Gram (Tur)",
+        "cat": "Pulse",
+        "season": "Kharif",
+        "score": "96%"
+      },
+      {
+        "name": "Bengal Gram (Chana)",
+        "cat": "Pulse",
+        "season": "Rabi",
+        "score": "92%"
+      },
+      {
+        "name": "Sorghum (Jowar)",
+        "cat": "Cereal",
+        "season": "Rabi",
+        "score": "89%"
+      }
+    ]
+  },
+  "Vijayapura": {
+    "zone": "Northern Dry Zone • 16.83°N, 75.71°E",
+    "soil": "Black Cotton Soil",
+    "ph": "7.5 – 8.5",
+    "rain": "590 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Black Cotton Soil",
+        74
+      ],
+      [
+        "Mixed Red and Black Soil",
+        18
+      ],
+      [
+        "Alluvial Soil",
+        8
+      ]
+    ],
+    "desc": "Shallow to deep black calcareous soils with high clay content and deep cracking in summer; suited to dryland horticulture.",
+    "crops": [
+      {
+        "name": "Sorghum (Jowar)",
+        "cat": "Cereal",
+        "season": "Rabi",
+        "score": "91%"
+      },
+      {
+        "name": "Grapes",
+        "cat": "Fruit",
+        "season": "Perennial",
+        "score": "90%"
+      },
+      {
+        "name": "Pomegranate",
+        "cat": "Fruit",
+        "season": "Perennial",
+        "score": "89%"
+      }
+    ]
+  },
+  "Yadgir": {
+    "zone": "North Eastern Dry • 16.77°N, 77.14°E",
+    "soil": "Black Cotton Soil",
+    "ph": "7.3 – 8.3",
+    "rain": "740 mm",
+    "fertility": "Mod–High",
+    "dist": [
+      [
+        "Black Cotton Soil",
+        64
+      ],
+      [
+        "Alluvial Soil",
+        20
+      ],
+      [
+        "Mixed Red and Black Soil",
+        16
+      ]
+    ],
+    "desc": "Deep black soils across the Bhima-Krishna basin with alluvial riverine strips supporting irrigated paddy and pulses.",
+    "crops": [
+      {
+        "name": "Red Gram (Tur)",
+        "cat": "Pulse",
+        "season": "Kharif",
+        "score": "93%"
+      },
+      {
+        "name": "Cotton",
+        "cat": "Commercial",
+        "season": "Kharif",
+        "score": "89%"
+      },
+      {
+        "name": "Paddy (Rice)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "86%"
+      }
+    ]
+  },
+  "Raichur": {
+    "zone": "North Eastern Dry • 16.20°N, 77.36°E",
+    "soil": "Black Cotton Soil",
+    "ph": "7.4 – 8.5",
+    "rain": "620 mm",
+    "fertility": "Mod–High",
+    "dist": [
+      [
+        "Black Cotton Soil",
+        60
+      ],
+      [
+        "Alluvial Soil",
+        25
+      ],
+      [
+        "Mixed Red and Black Soil",
+        15
+      ]
+    ],
+    "desc": "Positioned in the Krishna-Tungabhadra Doab; deep black cotton soils alongside fertile riverine alluvial tracts.",
+    "crops": [
+      {
+        "name": "Paddy (Rice)",
+        "cat": "Cereal",
+        "season": "Kharif/Rabi",
+        "score": "93%"
+      },
+      {
+        "name": "Cotton",
+        "cat": "Commercial",
+        "season": "Kharif",
+        "score": "91%"
+      },
+      {
+        "name": "Groundnut",
+        "cat": "Oilseed",
+        "season": "Rabi",
+        "score": "85%"
+      }
+    ]
+  },
+  "Bagalkote": {
+    "zone": "Northern Dry Zone • 16.18°N, 75.70°E",
+    "soil": "Black Cotton Soil",
+    "ph": "7.4 – 8.4",
+    "rain": "580 mm",
+    "fertility": "Mod–High",
+    "dist": [
+      [
+        "Black Cotton Soil",
+        68
+      ],
+      [
+        "Alluvial Soil",
+        18
+      ],
+      [
+        "Mixed Red and Black Soil",
+        14
+      ]
+    ],
+    "desc": "Deep black soils along the Ghataprabha and Malaprabha valleys with high potassium and calcium reserves.",
+    "crops": [
+      {
+        "name": "Sugarcane",
+        "cat": "Commercial",
+        "season": "Annual",
+        "score": "92%"
+      },
+      {
+        "name": "Maize",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "89%"
+      },
+      {
+        "name": "Pomegranate",
+        "cat": "Fruit",
+        "season": "Perennial",
+        "score": "87%"
+      }
+    ]
+  },
+  "Gadag": {
+    "zone": "Northern Dry Zone • 15.43°N, 75.63°E",
+    "soil": "Black Cotton Soil",
+    "ph": "7.3 – 8.4",
+    "rain": "610 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Black Cotton Soil",
+        66
+      ],
+      [
+        "Mixed Red and Black Soil",
+        24
+      ],
+      [
+        "Red Soil",
+        10
+      ]
+    ],
+    "desc": "Medium-to-deep black soils with high moisture retention, supporting dryland cotton, green gram, and chilli.",
+    "crops": [
+      {
+        "name": "Green Gram (Moong)",
+        "cat": "Pulse",
+        "season": "Kharif",
+        "score": "91%"
+      },
+      {
+        "name": "Cotton",
+        "cat": "Commercial",
+        "season": "Kharif",
+        "score": "89%"
+      },
+      {
+        "name": "Dry Chilli",
+        "cat": "Commercial",
+        "season": "Kharif",
+        "score": "87%"
+      }
+    ]
+  },
+  "Koppal": {
+    "zone": "Northern Dry Zone • 15.35°N, 76.15°E",
+    "soil": "Black Cotton Soil",
+    "ph": "7.2 – 8.3",
+    "rain": "590 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Black Cotton Soil",
+        56
+      ],
+      [
+        "Mixed Red and Black Soil",
+        26
+      ],
+      [
+        "Alluvial Soil",
+        18
+      ]
+    ],
+    "desc": "Medium black and mixed red-black soils with Tungabhadra canal alluvial pockets near Gangavathi.",
+    "crops": [
+      {
+        "name": "Paddy (Rice)",
+        "cat": "Cereal",
+        "season": "Kharif/Rabi",
+        "score": "91%"
+      },
+      {
+        "name": "Maize",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "88%"
+      },
+      {
+        "name": "Bengal Gram",
+        "cat": "Pulse",
+        "season": "Rabi",
+        "score": "86%"
+      }
+    ]
+  },
+  "Dakshina Kannada": {
+    "zone": "Coastal Zone • 12.87°N, 74.88°E",
+    "soil": "Laterite Soil",
+    "ph": "5.0 – 6.2",
+    "rain": "3850 mm",
+    "fertility": "Low–Mod",
+    "dist": [
+      [
+        "Laterite Soil",
+        65
+      ],
+      [
+        "Alluvial Soil",
+        22
+      ],
+      [
+        "Mountain and Forest Soil",
+        13
+      ]
+    ],
+    "desc": "Acidic, iron- and aluminium-rich Laterite soils formed under heavy monsoon leaching, paired with coastal alluvial valleys.",
+    "crops": [
+      {
+        "name": "Arecanut",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "95%"
+      },
+      {
+        "name": "Coconut",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "92%"
+      },
+      {
+        "name": "Paddy (Rice)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "88%"
+      }
+    ]
+  },
+  "Udupi": {
+    "zone": "Coastal Zone • 13.34°N, 74.74°E",
+    "soil": "Laterite Soil",
+    "ph": "5.1 – 6.1",
+    "rain": "4100 mm",
+    "fertility": "Low–Mod",
+    "dist": [
+      [
+        "Laterite Soil",
+        62
+      ],
+      [
+        "Alluvial Soil",
+        26
+      ],
+      [
+        "Mountain and Forest Soil",
+        12
+      ]
+    ],
+    "desc": "Porous, well-drained acidic Laterite uplands and fertile coastal alluvial lowlands; lime application improves pH.",
+    "crops": [
+      {
+        "name": "Paddy (Rice)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "93%"
+      },
+      {
+        "name": "Arecanut",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "92%"
+      },
+      {
+        "name": "Cashew",
+        "cat": "Fruit",
+        "season": "Perennial",
+        "score": "89%"
+      }
+    ]
+  },
+  "Uttara Kannada": {
+    "zone": "Coastal & Hill Zone • 14.80°N, 74.68°E",
+    "soil": "Mountain and Forest Soil",
+    "ph": "5.2 – 6.4",
+    "rain": "2900 mm",
+    "fertility": "Mod–High",
+    "dist": [
+      [
+        "Mountain and Forest Soil",
+        54
+      ],
+      [
+        "Laterite Soil",
+        30
+      ],
+      [
+        "Alluvial Soil",
+        16
+      ]
+    ],
+    "desc": "Humus-rich forest loams across the Sahyadri ghats transitioning to acidic coastal laterite and alluvial deltas.",
+    "crops": [
+      {
+        "name": "Arecanut",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "94%"
+      },
+      {
+        "name": "Black Pepper",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "91%"
+      },
+      {
+        "name": "Paddy (Rice)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "88%"
+      }
+    ]
+  },
+  "Shivamogga": {
+    "zone": "Southern Transition & Hill • 13.93°N, 75.57°E",
+    "soil": "Mountain and Forest Soil",
+    "ph": "5.5 – 6.8",
+    "rain": "1850 mm",
+    "fertility": "Mod–High",
+    "dist": [
+      [
+        "Mountain and Forest Soil",
+        48
+      ],
+      [
+        "Red Soil",
+        32
+      ],
+      [
+        "Laterite Soil",
+        20
+      ]
+    ],
+    "desc": "Organic-rich forest soils in Malnad taluks and red loamy soils in eastern plains; ideal for paddy and plantation crops.",
+    "crops": [
+      {
+        "name": "Arecanut",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "94%"
+      },
+      {
+        "name": "Paddy (Rice)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "92%"
+      },
+      {
+        "name": "Maize",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "86%"
+      }
+    ]
+  },
+  "Chikkamagaluru": {
+    "zone": "Hill & Southern Transition • 13.32°N, 75.77°E",
+    "soil": "Mountain and Forest Soil",
+    "ph": "5.4 – 6.6",
+    "rain": "1950 mm",
+    "fertility": "High",
+    "dist": [
+      [
+        "Mountain and Forest Soil",
+        58
+      ],
+      [
+        "Red Soil",
+        26
+      ],
+      [
+        "Black Cotton Soil",
+        16
+      ]
+    ],
+    "desc": "Deep, well-drained forest loams high in organic carbon across coffee-growing slopes, with red and black soils in eastern plains.",
+    "crops": [
+      {
+        "name": "Coffee (Arabica)",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "96%"
+      },
+      {
+        "name": "Cardamom & Pepper",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "91%"
+      },
+      {
+        "name": "Arecanut",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "88%"
+      }
+    ]
+  },
+  "Kodagu": {
+    "zone": "Hill Zone • 12.42°N, 75.74°E",
+    "soil": "Mountain and Forest Soil",
+    "ph": "5.3 – 6.5",
+    "rain": "2700 mm",
+    "fertility": "High",
+    "dist": [
+      [
+        "Mountain and Forest Soil",
+        72
+      ],
+      [
+        "Laterite Soil",
+        18
+      ],
+      [
+        "Alluvial Soil",
+        10
+      ]
+    ],
+    "desc": "Rich forest-humus loamy soils with high organic matter and acidic reaction, supporting shade-grown coffee and spices.",
+    "crops": [
+      {
+        "name": "Coffee (Robusta/Arabica)",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "97%"
+      },
+      {
+        "name": "Black Pepper",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "93%"
+      },
+      {
+        "name": "Coorg Mandarin",
+        "cat": "Fruit",
+        "season": "Perennial",
+        "score": "87%"
+      }
+    ]
+  },
+  "Hassan": {
+    "zone": "Southern Transition • 13.00°N, 76.10°E",
+    "soil": "Mountain and Forest Soil",
+    "ph": "5.8 – 7.0",
+    "rain": "1050 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Mountain and Forest Soil",
+        42
+      ],
+      [
+        "Red Soil",
+        40
+      ],
+      [
+        "Alluvial Soil",
+        18
+      ]
+    ],
+    "desc": "Transitional mix of Malnad forest loams in Sakleshpur and red sandy loams across central Hassan.",
+    "crops": [
+      {
+        "name": "Potato",
+        "cat": "Vegetable",
+        "season": "Kharif",
+        "score": "91%"
+      },
+      {
+        "name": "Coffee",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "89%"
+      },
+      {
+        "name": "Maize",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "87%"
+      }
+    ]
+  },
+  "Belagavi": {
+    "zone": "Northern Transition • 15.85°N, 74.50°E",
+    "soil": "Mixed Red and Black Soil",
+    "ph": "6.5 – 8.0",
+    "rain": "850 mm",
+    "fertility": "Mod–High",
+    "dist": [
+      [
+        "Mixed Red and Black Soil",
+        46
+      ],
+      [
+        "Black Cotton Soil",
+        34
+      ],
+      [
+        "Mountain and Forest Soil",
+        20
+      ]
+    ],
+    "desc": "Diverse transition from Western Ghats forest soils to deep black cotton and mixed red-black soils in Krishna basin.",
+    "crops": [
+      {
+        "name": "Sugarcane",
+        "cat": "Commercial",
+        "season": "Annual",
+        "score": "95%"
+      },
+      {
+        "name": "Maize",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "90%"
+      },
+      {
+        "name": "Soybean",
+        "cat": "Oilseed",
+        "season": "Kharif",
+        "score": "88%"
+      }
+    ]
+  },
+  "Dharwad": {
+    "zone": "Northern Transition • 15.46°N, 75.01°E",
+    "soil": "Mixed Red and Black Soil",
+    "ph": "6.8 – 8.1",
+    "rain": "770 mm",
+    "fertility": "Mod–High",
+    "dist": [
+      [
+        "Mixed Red and Black Soil",
+        48
+      ],
+      [
+        "Black Cotton Soil",
+        36
+      ],
+      [
+        "Red Soil",
+        16
+      ]
+    ],
+    "desc": "Medium-to-deep black soils in eastern taluks and red loamy soils in western Kalghatgi; renowned for Dharwad Pedha & cotton.",
+    "crops": [
+      {
+        "name": "Cotton",
+        "cat": "Commercial",
+        "season": "Kharif",
+        "score": "92%"
+      },
+      {
+        "name": "Soybean",
+        "cat": "Oilseed",
+        "season": "Kharif",
+        "score": "90%"
+      },
+      {
+        "name": "Wheat",
+        "cat": "Cereal",
+        "season": "Rabi",
+        "score": "86%"
+      }
+    ]
+  },
+  "Haveri": {
+    "zone": "Northern Transition • 14.79°N, 75.40°E",
+    "soil": "Mixed Red and Black Soil",
+    "ph": "6.6 – 7.9",
+    "rain": "780 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Mixed Red and Black Soil",
+        52
+      ],
+      [
+        "Red Soil",
+        28
+      ],
+      [
+        "Black Cotton Soil",
+        20
+      ]
+    ],
+    "desc": "Balanced red and medium black soils along the Varada and Tungabhadra basins; famous for Byadgi chilli.",
+    "crops": [
+      {
+        "name": "Byadgi Chilli",
+        "cat": "Commercial",
+        "season": "Kharif",
+        "score": "94%"
+      },
+      {
+        "name": "Maize",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "91%"
+      },
+      {
+        "name": "Cotton",
+        "cat": "Commercial",
+        "season": "Kharif",
+        "score": "88%"
+      }
+    ]
+  },
+  "Davanagere": {
+    "zone": "Central Dry & Transition • 14.46°N, 75.92°E",
+    "soil": "Alluvial Soil",
+    "ph": "6.7 – 7.9",
+    "rain": "660 mm",
+    "fertility": "Mod–High",
+    "dist": [
+      [
+        "Alluvial Soil",
+        38
+      ],
+      [
+        "Red Soil",
+        34
+      ],
+      [
+        "Mixed Red and Black Soil",
+        28
+      ]
+    ],
+    "desc": "Fertile Bhadra command alluvial tracts alongside red sandy loams and mixed black soils; major maize and paddy hub.",
+    "crops": [
+      {
+        "name": "Paddy (Rice)",
+        "cat": "Cereal",
+        "season": "Kharif/Summer",
+        "score": "93%"
+      },
+      {
+        "name": "Maize",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "91%"
+      },
+      {
+        "name": "Arecanut",
+        "cat": "Commercial",
+        "season": "Perennial",
+        "score": "86%"
+      }
+    ]
+  },
+  "Ballari": {
+    "zone": "Northern Dry Zone • 15.14°N, 76.92°E",
+    "soil": "Mixed Red and Black Soil",
+    "ph": "7.2 – 8.3",
+    "rain": "610 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Mixed Red and Black Soil",
+        48
+      ],
+      [
+        "Black Cotton Soil",
+        34
+      ],
+      [
+        "Alluvial Soil",
+        18
+      ]
+    ],
+    "desc": "Mixed red and black soils with Tungabhadra canal-irrigated alluvial belts supporting paddy, cotton, and chilli.",
+    "crops": [
+      {
+        "name": "Cotton",
+        "cat": "Commercial",
+        "season": "Kharif",
+        "score": "91%"
+      },
+      {
+        "name": "Paddy (Rice)",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "89%"
+      },
+      {
+        "name": "Dry Chilli",
+        "cat": "Commercial",
+        "season": "Kharif",
+        "score": "87%"
+      }
+    ]
+  },
+  "Vijayanagara": {
+    "zone": "Northern Dry Zone • 15.27°N, 76.39°E",
+    "soil": "Mixed Red and Black Soil",
+    "ph": "7.0 – 8.2",
+    "rain": "640 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Mixed Red and Black Soil",
+        50
+      ],
+      [
+        "Red Soil",
+        30
+      ],
+      [
+        "Alluvial Soil",
+        20
+      ]
+    ],
+    "desc": "Red sandy loams and mixed black soils around Tungabhadra reservoir; supports banana, sugarcane, and maize.",
+    "crops": [
+      {
+        "name": "Sugarcane",
+        "cat": "Commercial",
+        "season": "Annual",
+        "score": "91%"
+      },
+      {
+        "name": "Banana",
+        "cat": "Fruit",
+        "season": "Perennial",
+        "score": "89%"
+      },
+      {
+        "name": "Maize",
+        "cat": "Cereal",
+        "season": "Kharif",
+        "score": "88%"
+      }
+    ]
+  },
+  "Bidar": {
+    "zone": "North Eastern Transition • 17.91°N, 77.52°E",
+    "soil": "Mixed Red and Black Soil",
+    "ph": "6.4 – 7.8",
+    "rain": "890 mm",
+    "fertility": "Moderate",
+    "dist": [
+      [
+        "Mixed Red and Black Soil",
+        45
+      ],
+      [
+        "Laterite Soil",
+        30
+      ],
+      [
+        "Black Cotton Soil",
+        25
+      ]
+    ],
+    "desc": "Distinctive Bidar plateau Laterite soils alongside deep black cotton soils in river valleys.",
+    "crops": [
+      {
+        "name": "Red Gram (Tur)",
+        "cat": "Pulse",
+        "season": "Kharif",
+        "score": "92%"
+      },
+      {
+        "name": "Sugarcane",
+        "cat": "Commercial",
+        "season": "Annual",
+        "score": "88%"
+      },
+      {
+        "name": "Soybean",
+        "cat": "Oilseed",
+        "season": "Kharif",
+        "score": "87%"
+      }
+    ]
+  }
+}

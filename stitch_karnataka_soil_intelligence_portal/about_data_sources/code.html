@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About &amp; Data Sources — Karnataka Soil Intelligence</title>
+  <link rel="stylesheet" href="../assets/css/app.css?v=7">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-light-surface text-light-on-surface font-body antialiased">
+
+  <!-- Shared App Header -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../home_soil_map/code.html" class="flex items-center gap-gutter-sm min-w-0">
+        <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">eco</span>
+        </span>
+        <div class="flex flex-col min-w-0">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface leading-tight truncate">Karnataka Soil Intelligence</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant hidden sm:inline">ICAR &amp; NBSS&amp;LUP Spatial Atlas</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xs">
+        <a href="../home_soil_map/code.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">Home</a>
+        <a href="../home_soil_map/code.html#soil-map" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">Soil Map</a>
+        <a href="../soil_prediction_crop_recommendations/code.html#crop-recommender" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">Crop Recommendations</a>
+        <a href="../soil_prediction_crop_recommendations/code.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">Soil Prediction</a>
+        <a href="../about_data_sources/code.html" class="px-gutter-md py-gutter-xs rounded bg-light-surface-container-low text-light-primary font-label text-label-lg">About</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <button id="langToggleBtn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">translate</span>
+          <span>EN / ಕನ್ನಡ</span>
+        </button>
+        <a href="../sign_in_karnataka_soil_intelligence/code.html" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-sm transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">login</span>
+          <span>Sign In</span>
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav" class="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobileNav" aria-label="Mobile navigation" hidden class="md:hidden flex flex-col gap-gutter-xs px-gutter-md py-gutter-sm">
+      <a href="../home_soil_map/code.html" class="rounded-full px-gutter-md py-gutter-sm text-light-on-surface-variant hover:bg-light-surface-container-low">Home</a>
+      <a href="../home_soil_map/code.html#soil-map" class="rounded-full px-gutter-md py-gutter-sm text-light-on-surface-variant hover:bg-light-surface-container-low">Soil Map</a>
+      <a href="../soil_prediction_crop_recommendations/code.html#crop-recommender" class="rounded-full px-gutter-md py-gutter-sm text-light-on-surface-variant hover:bg-light-surface-container-low">Crop Recommendations</a>
+      <a href="../soil_prediction_crop_recommendations/code.html" class="rounded-full px-gutter-md py-gutter-sm text-light-on-surface-variant hover:bg-light-surface-container-low">Soil Prediction</a>
+      <a href="../about_data_sources/code.html" class="rounded-full px-gutter-md py-gutter-sm text-light-on-surface-variant hover:bg-light-surface-container-low">About</a>
+      <a href="../sign_in_karnataka_soil_intelligence/code.html" class="rounded-full px-gutter-md py-gutter-sm text-light-primary hover:bg-light-surface-container-low">Sign In</a>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col gap-section">
+    <section class="border-b border-light-outline-variant pb-gutter-lg flex flex-col gap-gutter-xs">
+      <h1 class="font-headline text-headline-lg text-light-on-surface">About Karnataka Soil Intelligence</h1>
+      <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">
+        Built for farmers, agricultural students, and researchers to explore Karnataka&#39;s 31-district soil diversity and make evidence-informed crop planning decisions.
+      </p>
+    </section>
+
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+      <article class="p-gutter-lg rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-light-on-surface">Credible Agronomic Data Sources</h2>
+        <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+          <li><strong class="text-light-on-surface">ICAR &amp; NBSS&amp;LUP:</strong> Soil taxonomy, major soil groups (Red, Black Cotton, Laterite, Alluvial, Mountain &amp; Forest, Mixed Red &amp; Black), and pH ranges.</li>
+          <li><strong class="text-light-on-surface">Karnataka Dept. of Agriculture:</strong> District-wise agro-climatic zones and seasonal crop suitability (Kharif, Rabi, Summer).</li>
+          <li><strong class="text-light-on-surface">KSRSAC &amp; Open GeoJSON:</strong> Authentic district boundaries across all 31 districts of Karnataka.</li>
+          <li><strong class="text-light-on-surface">IMD Climate Datasets:</strong> Long-term district annual rainfall and mean temperature baselines.</li>
+        </ul>
+      </article>
+
+      <article class="p-gutter-lg rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-light-on-surface">Methodology &amp; Transparency</h2>
+        <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+          <li><strong class="text-light-on-surface">Multi-Soil Districts:</strong> Districts rarely contain a single uniform soil. Where districts span multiple soil zones, approximate percentages are shown.</li>
+          <li><strong class="text-light-on-surface">Rule-Based Prediction:</strong> Soil classification and crop scoring use transparent, ICAR-aligned agronomic thresholds rather than black-box claims.</li>
+          <li><strong class="text-light-on-surface">Estimated Suitability:</strong> Crop suitability percentages are decision-support estimates, not guaranteed yield forecasts.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest mt-section">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+      <div>
+        <p class="font-headline text-title-md text-light-on-surface">Karnataka Soil Intelligence</p>
+        <p class="font-body text-label-sm text-light-on-surface-variant">Data aligned with ICAR, NBSS&amp;LUP, Karnataka Dept. of Agriculture, KSRSAC &amp; IMD.</p>
+      </div>
+      <p class="font-body text-label-sm text-light-on-surface-variant">
+        Soil distributions &amp; crop suitability scores are agronomic estimates, not guaranteed yields.
+      </p>
+    </div>
+  </footer>
+
+
+  <script src="../assets/js/site.js?v=5" defer></script>
+</body></html>
