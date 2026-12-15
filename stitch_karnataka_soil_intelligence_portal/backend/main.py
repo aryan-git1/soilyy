@@ -726,6 +726,7 @@ def create_app(database_path: str | Path | None = None) -> FastAPI:
         "soil_prediction_crop_recommendations",
         "about_data_sources",
         "sign_in_karnataka_soil_intelligence",
+        "farmer_profile",
     ):
         app.mount(
             f"/{page_name}",

@@ -222,6 +222,20 @@ class BackendApiTests(unittest.TestCase):
         self.assertEqual(self.client.get("/api/v1/districts").headers["cache-control"], "no-store")
         self.assertEqual(self.client.get("/backend/data/soil_intelligence.sqlite3").status_code, 404)
 
+    def test_all_portal_pages_are_served(self) -> None:
+        for route in (
+            "/home_soil_map/code.html",
+            "/district_details_bengaluru_rural/code.html",
+            "/soil_prediction_crop_recommendations/code.html",
+            "/about_data_sources/code.html",
+            "/sign_in_karnataka_soil_intelligence/code.html",
+            "/farmer_profile/code.html",
+        ):
+            with self.subTest(route=route):
+                response = self.client.get(route)
+                self.assertEqual(response.status_code, 200)
+                self.assertIn("<html", response.text.lower())
+
     def test_report_result_is_recomputed_not_accepted_from_client(self) -> None:
         self.register("server-authoritative@example.com")
         forged = self.post(

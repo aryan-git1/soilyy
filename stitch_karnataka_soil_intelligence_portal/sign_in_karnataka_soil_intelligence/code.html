@@ -1,8 +1,8 @@
 <!DOCTYPE html><html lang="en"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sign In — Karnataka Soil Intelligence</title>
-  <link rel="stylesheet" href="../assets/css/app.css?v=7">
+  <title>Sign In — Crop Planner</title>
+  <link rel="stylesheet" href="../assets/css/app.css?v=8">
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
@@ -15,15 +15,21 @@
   <main class="flex-1 flex flex-col items-center justify-center px-gutter-md py-gutter-xl">
     <div class="w-full max-w-md flex flex-col gap-gutter-lg">
       <!-- Brand Header -->
-      <a href="../home_soil_map/code.html" class="flex items-center justify-center gap-gutter-sm self-center">
-        <span class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
-          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">eco</span>
-        </span>
-        <div class="flex flex-col">
-          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-tight">Karnataka Soil Intelligence</span>
-          <span class="font-label text-label-sm text-light-on-surface-variant">ICAR &amp; NBSS&amp;LUP Spatial Atlas</span>
-        </div>
-      </a>
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <a href="../home_soil_map/code.html" class="flex items-center gap-gutter-sm">
+          <span class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">eco</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-tight">Crop Planner</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant">ICAR &amp; NBSS&amp;LUP Spatial Atlas</span>
+          </div>
+        </a>
+        <button id="langToggleBtn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full border border-light-outline-variant font-label text-label-sm shrink-0">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">translate</span>
+          <span id="langLabel">EN / ಕನ್ನಡ</span>
+        </button>
+      </div>
 
       <!-- Centered Auth Card -->
       <section aria-labelledby="auth-heading" class="p-gutter-lg md:p-gutter-xl rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-gutter-lg">
@@ -72,7 +78,7 @@
         </div>
 
         <p class="font-body text-body-md text-light-on-surface-variant text-center">
-          New to Karnataka Soil Intelligence?
+          New to Crop Planner?
           <button id="toggleModeBtn" type="button" class="font-label text-label-lg text-light-primary hover:underline ml-1">Create account</button>
         </p>
       </section>
@@ -86,12 +92,13 @@
 
   <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest">
     <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
-      <p class="font-body text-label-sm text-light-on-surface-variant">Karnataka Soil Intelligence • ICAR &amp; NBSS&amp;LUP Spatial Atlas</p>
+      <p class="font-body text-label-sm text-light-on-surface-variant">Crop Planner • ICAR &amp; NBSS&amp;LUP Spatial Atlas</p>
       <p class="font-body text-label-sm text-light-on-surface-variant">Email and password sign-in is available for this local app.</p>
     </div>
   </footer>
+  <script src="../assets/js/i18n.js?v=2" defer></script>
   <script src="../assets/js/api.js" defer></script>
-  <script src="../assets/js/sign_in_karnataka_soil_intelligence.js?v=2" defer></script>
+  <script src="../assets/js/sign_in_karnataka_soil_intelligence.js?v=4" defer></script>
 
 
 </body></html>

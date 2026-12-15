@@ -1,11 +1,11 @@
 ---
-name: "Karnataka Soil Intelligence"
+name: "Crop Planner"
 description: "An agricultural technology design system pairing deep forest green, crisp white surfaces, and earthy soil-brown accents for geospatial mapping and agronomic clarity."
 ---
 
 ## Overview
 
-Karnataka Soil Intelligence serves farmers, agricultural students, and researchers across Karnataka's 31 districts. The interface balances scientific credibility with approachable clarity: generous white and pale-sage canvas surfaces keep dense geospatial maps, pH/NPK tables, and crop suitability cards effortless to scan on both desktop workstations and field mobile devices.
+Crop Planner serves farmers, agricultural students, and researchers across Karnataka's 31 districts. The interface balances scientific credibility with approachable clarity: generous white and pale-sage canvas surfaces keep dense geospatial maps, pH/NPK tables, and crop suitability cards effortless to scan on both desktop workstations and field mobile devices.
 
 The visual style is **Corporate / Modern Agricultural Tech**: structured grid discipline, crisp tonal layering, restrained earthy accents, and zero decorative clutter.
 

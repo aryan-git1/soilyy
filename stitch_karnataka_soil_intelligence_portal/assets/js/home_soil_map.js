@@ -465,38 +465,6 @@ const KARNATAKA_GEOJSON = {"type":"FeatureCollection","features":[{"type":"Featu
       }
     });
 
-    // Language toggle (EN / Kannada)
-    let isKn = false;
-    const I18N = {
-      en: {
-        brand: 'Karnataka Soil Intelligence',
-        nav_home: 'Home', nav_map: 'Soil Map', nav_crops: 'Crop Recommendations', nav_predict: 'Soil Prediction', nav_about: 'About',
-        hero_title: 'Understand Your Soil. Grow Smarter.',
-        hero_sub: "Explore Karnataka's soil diversity and discover the crops best suited to your land.",
-        hero_cta: 'Explore Karnataka Soil Map', hero_cta_sec: 'Predict Soil & Crops',
-        map_heading: 'Interactive Karnataka District & Soil Map',
-        map_sub: 'Click any of the 31 districts to inspect dominant soil types, pH, rainfall, and best crop recommendations.'
-      },
-      kn: {
-        brand: 'ಕರ್ನಾಟಕ ಮಣ್ಣು ಮಾಹಿತಿ',
-        nav_home: 'ಮುಖಪುಟ', nav_map: 'ಮಣ್ಣಿನ ನಕ್ಷೆ', nav_crops: 'ಬೆಳೆ ಶಿಫಾರಸು', nav_predict: 'ಮಣ್ಣಿನ ಮುನ್ಸೂಚನೆ', nav_about: 'ಮಾಹಿತಿ',
-        hero_title: 'ನಿಮ್ಮ ಮಣ್ಣನ್ನು ಅರಿಯಿರಿ. ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ ಬೆಳೆಯಿರಿ.',
-        hero_sub: 'ಕರ್ನಾಟಕದ ಮಣ್ಣಿನ ವೈವಿಧ್ಯತೆಯನ್ನು ಅನ್ವೇಷಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಭೂಮಿಗೆ ಸೂಕ್ತವಾದ ಬೆಳೆಗಳನ್ನು ತಿಳಿಯಿರಿ.',
-        hero_cta: 'ಕರ್ನಾಟಕ ಮಣ್ಣಿನ ನಕ್ಷೆ ನೋಡಿ', hero_cta_sec: 'ಮಣ್ಣು ಮತ್ತು ಬೆಳೆ ಮುನ್ಸೂಚನೆ',
-        map_heading: 'ಸಂವಾದಾತ್ಮಕ ಕರ್ನಾಟಕ ಜಿಲ್ಲಾ ಮತ್ತು ಮಣ್ಣಿನ ನಕ್ಷೆ',
-        map_sub: 'ಮಣ್ಣಿನ ವಿಧಗಳು, pH, ಮಳೆ ಮತ್ತು ಉತ್ತಮ ಬೆಳೆ ಶಿಫಾರಸುಗಳನ್ನು ನೋಡಲು 31 ಜಿಲ್ಲೆಗಳಲ್ಲಿ ಒಂದನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ.'
-      }
-    };
-    document.getElementById('langToggleBtn').addEventListener('click', () => {
-      isKn = !isKn;
-      const dict = isKn ? I18N.kn : I18N.en;
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (dict[key]) el.textContent = dict[key];
-      });
-      document.getElementById('langLabel').textContent = isKn ? 'ಕನ್ನಡ / EN' : 'EN / ಕನ್ನಡ';
-    });
-
     // Init
     selectDistrict('Bengaluru Rural');
     window.KsiApi.get('/api/v1/districts')

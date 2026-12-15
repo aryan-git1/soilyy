@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Explore soil maps, crop recommendations, and data sources for Karnataka.">
-  <title>Karnataka Soil Intelligence</title>
-  <link rel="stylesheet" href="assets/css/app.css?v=7">
+  <title>Crop Planner</title>
+  <link rel="stylesheet" href="assets/css/app.css?v=8">
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
 </head>
 <body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased">
@@ -14,7 +14,13 @@
       <div aria-hidden="true" class="hero-glow absolute inset-0"></div>
       <div aria-hidden="true" class="hero-overlay absolute inset-0"></div>
       <div class="hero-content relative flex flex-col justify-center gap-gutter-lg px-gutter-lg md:px-section">
-        <p class="inline-flex items-center gap-gutter-sm self-start rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-sm text-light-primary">Karnataka Soil Intelligence <span class="text-light-on-surface-variant">/ 31 districts</span></p>
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <p class="inline-flex items-center gap-gutter-sm self-start rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-sm text-light-primary">Crop Planner <span class="text-light-on-surface-variant">/ 31 districts</span></p>
+          <button id="langToggleBtn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">translate</span>
+            <span id="langLabel">EN / ಕನ್ನಡ</span>
+          </button>
+        </div>
         <h1 class="font-headline text-headline-lg text-light-on-surface md:text-display-lg">Know your soil. <span class="text-light-primary">Grow with confidence.</span></h1>
         <p class="max-w-2xl text-body-lg text-light-on-surface-variant">Explore Karnataka's district soil profiles, compare crop fit, and get clear rule-based guidance from one local portal.</p>
         <div class="flex flex-wrap gap-gutter-sm">
@@ -44,8 +50,13 @@
         <h2 class="font-headline text-title-lg text-light-primary">Local Account</h2>
         <p class="mt-gutter-xs text-body-md text-light-on-surface-variant">Create an email/password account, sign in, and access your private saved reports.</p>
       </a>
+      <a href="farmer_profile/code.html" class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg transition-colors hover:bg-light-surface-container-low">
+        <h2 class="font-headline text-title-lg text-light-primary">Farmer Information</h2>
+        <p class="mt-gutter-xs text-body-md text-light-on-surface-variant">Save your name, location, farm area, crop, and irrigation details.</p>
+      </a>
     </nav>
     <p class="mt-gutter-xl text-label-sm text-light-on-surface-variant">Local backend: SQLite accounts, sessions, rule-based soil predictions, and saved reports. Google OAuth is not configured.</p>
   </main>
+  <script src="assets/js/i18n.js?v=2" defer></script>
 </body>
 </html>

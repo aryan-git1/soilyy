@@ -1,4 +1,4 @@
-# Karnataka Soil Intelligence backend
+# Crop Planner backend
 
 ## Local architecture
 

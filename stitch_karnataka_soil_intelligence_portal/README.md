@@ -1,4 +1,4 @@
-# Karnataka Soil Intelligence local prototype
+# Crop Planner local prototype
 
 ## Run locally
 

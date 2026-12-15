@@ -5,6 +5,7 @@
   const submitButton = form.querySelector('button[type="submit"]');
   const feedback = document.getElementById("authFeedback");
   const submitLabel = submitButton.querySelector("span:last-child");
+  let hasInteracted = false;
 
   function showMessage(title, message) {
     document.getElementById("authFeedbackTitle").textContent = title;
@@ -32,6 +33,7 @@
   }
 
   document.getElementById("togglePassBtn").addEventListener("click", () => {
+    hasInteracted = true;
     const hidden = passwordInput.type === "password";
     passwordInput.type = hidden ? "text" : "password";
     document.getElementById("togglePassIcon").textContent = hidden
@@ -40,6 +42,7 @@
   });
 
   document.getElementById("toggleModeBtn").addEventListener("click", () => {
+    hasInteracted = true;
     isSignUp = !isSignUp;
     feedback.hidden = true;
     updateMode();
@@ -47,6 +50,7 @@
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
+    hasInteracted = true;
     if (!form.reportValidity()) {
       return;
     }
@@ -62,6 +66,9 @@
         isSignUp ? "/api/v1/auth/register" : "/api/v1/auth/login",
         { email, password }
       );
+      if (isSignUp) {
+        isSignUp = false;
+      }
       showMessage(
         isSignUp ? "Account created" : "Signed in",
         `Signed in as ${user.email}. Your session is protected by an HttpOnly cookie.`
@@ -85,6 +92,7 @@
   });
 
   document.getElementById("logoutBtn").addEventListener("click", async () => {
+    hasInteracted = true;
     try {
       await window.KsiApi.post("/api/v1/auth/logout", {});
       document.getElementById("logoutBtn").hidden = true;
@@ -101,11 +109,14 @@
 
   window.KsiApi.get("/api/v1/auth/me")
     .then((user) => {
+      if (hasInteracted) {
+        return;
+      }
       showMessage("You are signed in", `Signed in as ${user.email}.`);
       document.getElementById("logoutBtn").hidden = false;
     })
     .catch((error) => {
-      if (!(error instanceof window.KsiApi.ApiError) || error.status !== 401) {
+      if (!hasInteracted && (!(error instanceof window.KsiApi.ApiError) || error.status !== 401)) {
         showMessage(
           "Backend unavailable",
           "Start the local API to use account sign-in and saved reports."
