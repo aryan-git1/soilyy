@@ -533,6 +533,17 @@ def create_app(database_path: str | Path | None = None) -> FastAPI:
     def health() -> dict[str, str]:
         return {"status": "ok"}
 
+    @app.get("/favicon.ico", include_in_schema=False)
+    def favicon() -> Response:
+        svg = (
+            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
+            '<rect width="64" height="64" rx="12" fill="#356859"/>'
+            '<path d="M32 50V22M32 32c-8-8-16-8-16-8 0 10 8 16 16 16m0-8c8-8 16-8 16-8 0 10-8 16-16 16"'
+            ' fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+            '</svg>'
+        )
+        return Response(content=svg, media_type="image/svg+xml")
+
     @app.post("/api/v1/auth/register", status_code=201)
     def register(
         body: AccountInput,
@@ -584,6 +595,27 @@ def create_app(database_path: str | Path | None = None) -> FastAPI:
     @app.get("/api/v1/auth/me")
     def who_am_i(user: dict[str, Any] = Depends(current_user)) -> dict[str, Any]:
         return user
+
+    @app.get("/api/v1/auth/status")
+    def auth_status(
+        request: Request,
+        connection: sqlite3.Connection = Depends(get_db),
+    ) -> dict[str, Any]:
+        token = request.cookies.get(SESSION_COOKIE)
+        if not token:
+            return {"authenticated": False, "user": None}
+        token_hash = hashlib.sha256(token.encode("utf-8")).hexdigest()
+        row = connection.execute(
+            """
+            SELECT u.id, u.email, u.audience
+            FROM sessions AS s JOIN users AS u ON u.id = s.user_id
+            WHERE s.token_hash = ? AND s.expires_at > ?
+            """,
+            (token_hash, int(time.time())),
+        ).fetchone()
+        if row is None:
+            return {"authenticated": False, "user": None}
+        return {"authenticated": True, "user": _public_user(row)}
 
     @app.post("/api/v1/auth/logout")
     def logout(

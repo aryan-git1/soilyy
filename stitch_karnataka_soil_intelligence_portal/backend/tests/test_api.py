@@ -111,6 +111,10 @@ class BackendApiTests(unittest.TestCase):
             },
         )
         self.assertEqual(response.status_code, 201)
+        status = self.client.get("/api/v1/auth/status")
+        self.assertEqual(status.status_code, 200)
+        self.assertTrue(status.json()["authenticated"])
+        self.assertEqual(status.json()["user"]["email"], "farmer@example.com")
         cookie = response.headers["set-cookie"].lower()
         self.assertIn("httponly", cookie)
         self.assertIn("samesite=strict", cookie)
@@ -135,6 +139,7 @@ class BackendApiTests(unittest.TestCase):
         logout = self.client.post("/api/v1/auth/logout", headers={"Origin": ORIGIN})
         self.assertEqual(logout.status_code, 200)
         self.assertEqual(self.client.get("/api/v1/auth/me").status_code, 401)
+        self.assertFalse(self.client.get("/api/v1/auth/status").json()["authenticated"])
 
     def test_registration_defaults_audience_for_simple_email_form(self) -> None:
         response = self.post(
@@ -221,6 +226,9 @@ class BackendApiTests(unittest.TestCase):
         self.assertIn("script-src 'self'", page.headers["content-security-policy"])
         self.assertEqual(self.client.get("/api/v1/districts").headers["cache-control"], "no-store")
         self.assertEqual(self.client.get("/backend/data/soil_intelligence.sqlite3").status_code, 404)
+        favicon = self.client.get("/favicon.ico")
+        self.assertEqual(favicon.status_code, 200)
+        self.assertEqual(favicon.headers["content-type"], "image/svg+xml")
 
     def test_all_portal_pages_are_served(self) -> None:
         for route in (

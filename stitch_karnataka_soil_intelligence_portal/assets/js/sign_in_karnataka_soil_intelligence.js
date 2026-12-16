@@ -62,15 +62,16 @@
     try {
       const email = document.getElementById("authEmail").value.trim();
       const password = passwordInput.value;
+      const creatingAccount = isSignUp;
       const user = await window.KsiApi.post(
-        isSignUp ? "/api/v1/auth/register" : "/api/v1/auth/login",
+        creatingAccount ? "/api/v1/auth/register" : "/api/v1/auth/login",
         { email, password }
       );
-      if (isSignUp) {
+      if (creatingAccount) {
         isSignUp = false;
       }
       showMessage(
-        isSignUp ? "Account created" : "Signed in",
+        creatingAccount ? "Account created" : "Signed in",
         `Signed in as ${user.email}. Your session is protected by an HttpOnly cookie.`
       );
       document.getElementById("logoutBtn").hidden = false;
@@ -107,13 +108,15 @@
     }
   });
 
-  window.KsiApi.get("/api/v1/auth/me")
-    .then((user) => {
+  window.KsiApi.get("/api/v1/auth/status")
+    .then((status) => {
       if (hasInteracted) {
         return;
       }
-      showMessage("You are signed in", `Signed in as ${user.email}.`);
-      document.getElementById("logoutBtn").hidden = false;
+      if (status.authenticated && status.user) {
+        showMessage("You are signed in", `Signed in as ${status.user.email}.`);
+        document.getElementById("logoutBtn").hidden = false;
+      }
     })
     .catch((error) => {
       if (!hasInteracted && (!(error instanceof window.KsiApi.ApiError) || error.status !== 401)) {

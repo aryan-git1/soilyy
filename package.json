@@ -1,0 +1,11 @@
+{
+  "name": "crop-planner-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix .\\stitch_karnataka_soil_intelligence_portal run build",
+    "dev": "npm --prefix .\\stitch_karnataka_soil_intelligence_portal run dev",
+    "start": "npm --prefix .\\stitch_karnataka_soil_intelligence_portal run start",
+    "test:backend": "npm --prefix .\\stitch_karnataka_soil_intelligence_portal run test:backend"
+  }
+}

@@ -204,6 +204,13 @@
 
   async function loadReports() {
     try {
+      const status = await window.KsiApi.get("/api/v1/auth/status");
+      if (!status.authenticated) {
+        signInLink.hidden = false;
+        reportStatus.textContent = "Sign in to save and view your private soil reports.";
+        reportList.replaceChildren();
+        return;
+      }
       const reports = await window.KsiApi.get("/api/v1/reports");
       signInLink.hidden = true;
       renderReports(reports);
